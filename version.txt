@@ -1,0 +1,3 @@
+versionCode=120
+sha256=5bfc42e1bf6a6a6b330f501a18138e3f9828e188078bb8463577ffa66f185d06
+Version 0.9.12: Updates kommen ab jetzt ohne Schlüssel, ein Tipp auf „Update“ genügt
